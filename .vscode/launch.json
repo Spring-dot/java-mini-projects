@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Debug Hello World",
+      "request": "launch",
+      "mainClass": "com.example.helloworld.HelloWorld",
+      "projectName": "hello-world"
+    },
+    {
+      "type": "java",
+      "name": "Debug Calculator",
+      "request": "launch",
+      "mainClass": "com.example.calculator.CalculatorApp",
+      "projectName": "calculator"
+    },
+    {
+      "type": "java",
+      "name": "Debug Text Utils",
+      "request": "launch",
+      "mainClass": "com.example.textutils.TextUtilsApp",
+      "projectName": "text-utils"
+    }
+  ]
+}

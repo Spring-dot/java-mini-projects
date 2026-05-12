@@ -1,0 +1,36 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Gradle: Build all",
+      "type": "shell",
+      "command": "./gradlew build",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$javac"],
+      "presentation": {
+        "reveal": "always"
+      }
+    },
+    {
+      "label": "Gradle: Run hello-world",
+      "type": "shell",
+      "command": "./gradlew :hello-world:run",
+      "problemMatcher": []
+    },
+    {
+      "label": "Gradle: Run calculator",
+      "type": "shell",
+      "command": "./gradlew :calculator:run",
+      "problemMatcher": []
+    },
+    {
+      "label": "Gradle: Run text-utils",
+      "type": "shell",
+      "command": "./gradlew :text-utils:run",
+      "problemMatcher": []
+    }
+  ]
+}
